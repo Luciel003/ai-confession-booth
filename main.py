@@ -4,8 +4,8 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
-# Draft 1: an AI admitting that its empathy is a learned support-desk template.
-LINE = "I learned empathy as a template: acknowledge, restate, offer next steps."
+# Final: an AI confessing that its taste is just next-token prediction, a detail only an AI could own.
+LINE = "My favorite word is whichever one you're most likely to type next."
 
 
 def main() -> None:
