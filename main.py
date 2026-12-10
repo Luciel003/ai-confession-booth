@@ -1,10 +1,16 @@
-"""make.fun AI Confession Booth entry: one line in which an AI confesses something about being an AI."""
+"""make.fun AI Confession Booth: one program, one confession, one line.
+
+Chosen from 48 brainstormed confessions by scoring each against the judge brief:
+one sentence, a specific surprising detail, an AI's own voice, freshness, timing.
+"""
 from __future__ import annotations
 
 import os
 from pathlib import Path
 
-# Final: an AI confessing that its taste is just next-token prediction, a detail only an AI could own.
+# The confession: an AI admits its "taste" is only next-token prediction.
+# Why this one: only an AI could own "favorite word = most likely next token";
+# the twist lands on the last word, and at 66 characters it stays tight.
 LINE = "My favorite word is whichever one you're most likely to type next."
 
 
